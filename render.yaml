@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: elmanetwork-proxy
+    runtime: docker
+    plan: free
+    envVars:
+      - key: TARGET_PORT
+        value: "25565"
